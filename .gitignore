@@ -1,0 +1,6 @@
+oracleJdk-27.jdk/
+build/classes/
+dist/
+*.dmg
+*.exe
+.DS_Store
